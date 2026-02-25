@@ -1,0 +1,1 @@
+ build\\web\\manifest.json:  D:\\New\ folder\ (2)\\Poker\\frontend\\web\\index.html D:\\New\ folder\ (2)\\Poker\\frontend\\web\\manifest.json
